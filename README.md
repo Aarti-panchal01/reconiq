@@ -1,5 +1,7 @@
 # ReconIQ
 
+[![tests](https://github.com/Aarti-panchal01/reconiq/actions/workflows/ci.yml/badge.svg)](https://github.com/Aarti-panchal01/reconiq/actions/workflows/ci.yml)
+
 **Track:** AI Finance Controller — Razorpay AI Buildathon 2026
 
 A multi-rail settlement reconciliation engine that closes the loop between a
@@ -10,6 +12,10 @@ anomalous.
 
 **Live:** https://reconiq.vercel.app
 **Repo:** https://github.com/Aarti-panchal01/reconiq
+
+![The dashboard: 132 settlements wrongly flagged by a simple reconciler, 0 by this engine](docs/images/dashboard.png)
+
+> **Status (December 2026):** the engine and dashboard work. Saved run history is off, because its Supabase project no longer exists.
 
 ---
 
