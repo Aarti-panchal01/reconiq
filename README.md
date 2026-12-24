@@ -278,8 +278,8 @@ default was swapped to a model confirmed free via OpenRouter's live
 ```bash
 npm install
 npm test          # 36 tests, ~1s
-npx tsc --noEmit  # typecheck
 npm run build     # production build
+npx tsc --noEmit  # typecheck (needs a build first)
 npm run dev       # dashboard at http://localhost:3000 (or next free port)
 ```
 
