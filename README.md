@@ -291,6 +291,23 @@ Set the three `SUPABASE_*` values to persist batch runs (apply
 `supabase/schema.sql` via your project's SQL Editor once); without them,
 the engine works identically, it just doesn't save a history.
 
+## The story
+
+**Why I built it.** Money from one online order can reach the bank as part of a bundle, minus fees and refunds, days later. I built this for the Razorpay AI Buildathon in August 2026, to match those records and explain every difference.
+
+**What I learned**
+
+- Exact matching rules should go first. AI is only useful for what's left over
+- When two answers are possible, ask a person
+- Fees, refunds and partial payments are the real problem, not an edge case
+
+**With more time**
+
+- Try it on real, anonymised settlement files
+- Let the finance person's decisions improve the rules
+
+**Where it stands.** Finished as a hackathon project, and the site is live with made-up data. Saving past runs is off, because its database is no longer available.
+
 ## What's intentionally not built
 
 No job queue or background worker — batches are 50–2000 rows, not big
